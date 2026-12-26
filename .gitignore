@@ -1,0 +1,9 @@
+# Build directories and downloaded/local artifacts
+build-*/
+bin/
+__pycache__/
+*.py[cod]
+.venv/
+*.glb
+*.gltf
+*.log
